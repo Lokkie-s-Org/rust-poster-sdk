@@ -7,7 +7,6 @@ edition = "2021"
 description = "Unofficial strongly typed asynchronous Rust SDK for the Poster POS Web API"
 license = "MIT"
 repository = "https://github.com/Lokkie-s-Org/rust-poster-sdk"
-homepage = "https://github.com/Lokkie-s-Org/rust-poster-sdk"
 keywords = ["poster", "pos", "api", "async", "client"]
 categories = ["api-bindings", "network-programming", "asynchronous"]
 
