@@ -14,7 +14,11 @@ the client, executor and retry state are structured.
 ```toml
 [dependencies]
 poster-api-sdk = "0.1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 ```
+
+The example uses `#[tokio::main]`; the SDK itself is runtime-agnostic and
+only requires an async executor.
 
 ## Quick start (synthetic example)
 
